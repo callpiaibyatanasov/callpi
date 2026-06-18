@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "CallPi",
+    "slug": "callpi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "callpi",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.callpi.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.callpi.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "firebase": {
+        "apiKey": "AIzaSyBNUD0uODsLDXCnyZ8kOK5RRAW0cEXTcK0",
+        "authDomain": "callpi.firebaseapp.com",
+        "projectId": "callpi",
+        "storageBucket": "callpi.firebasestorage.app",
+        "messagingSenderId": "632366596305",
+        "appId": "1:632366596305:web:ebd5d7daab28530ae945f0",
+        "measurementId": "G-D5NJQKX8TJ"
+      }
+    }
+  }
+}
