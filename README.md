@@ -1,5 +1,7 @@
 # CallPi
 
+CallPi is an app for making an AI Receptionist for small businesses in Eastern Europe. This repository contains the **frontend** (Expo / React Native + Firebase).
+
 AI асистент за резервации — приложение за собственици на барбершопи, маникюр и
 салони за красота. С няколко клика създаваш AI асистент, който вдига телефона,
 записва клиенти и попълва резервациите ти автоматично.
@@ -62,9 +64,19 @@ src/
 2. Екранът **Асистент** дава виртуалния номер + GSM код за пренасочване на
    обажданията (`**21*<номер>#`).
 3. Клиент звъни → обаждането стига до voice backend-а → асистентът записва
-   `reservations/{id}` с `businessId`.
+   `reservations/{id}` с `ownerUid`.
 4. Резервациите се появяват live в приложението; собственикът ги потвърждава,
    завършва или отказва.
+
+## Съвместна работа (Git)
+
+```bash
+git clone https://github.com/callpiaibyatanasov/callpi.git
+cd callpi
+npm install
+```
+
+Преди да пипаш код: `git pull`. Работи на branch → Pull Request → merge в `main`.
 
 ## Публикуване
 
