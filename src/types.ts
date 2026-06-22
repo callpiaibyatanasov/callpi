@@ -57,6 +57,9 @@ export type ReservationStatus = 'pending' | 'confirmed' | 'cancelled' | 'complet
 export interface Reservation {
   id: string;
   ownerUid: string;
+  calendarId?: string;
+  staffName?: string;
+  staffId?: string;
   date: string; // "2026-06-20"
   time: string; // "15:00"
   name: string;
