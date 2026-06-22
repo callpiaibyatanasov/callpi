@@ -16,9 +16,16 @@ const RESERVATIONS = 'reservations';
 
 function reservationFromDoc(id: string, raw: Record<string, unknown>): Reservation {
   const legacyOwner = raw.businessId as string | undefined;
+  if (__DEV__) {
+    console.log('[reservations] raw booking object', { id, ...raw });
+  }
+
   return {
     id,
     ownerUid: (raw.ownerUid as string) ?? legacyOwner ?? '',
+    calendarId: raw.calendarId == null ? undefined : String(raw.calendarId),
+    staffName: typeof raw.staffName === 'string' ? raw.staffName.trim() : undefined,
+    staffId: raw.staffId == null ? undefined : String(raw.staffId),
     date: (raw.date as string) ?? '',
     time: (raw.time as string) ?? '',
     name: (raw.name as string) ?? '',
